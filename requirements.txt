@@ -14,5 +14,3 @@ discord.py
 pydub
 ffmpeg-python
 Flask
-SpeechRecognition
-PyAudio
