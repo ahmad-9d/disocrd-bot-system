@@ -1,6 +1,6 @@
 {
   "packages": [
-    "portaudio"
+    "ffmpeg"
   ],
   "nixpacks_build_cmd": "python -m venv --copies /opt/venv && . /opt/venv/bin/activate && pip install -r requirements.txt",
   "nixpacks_start_cmd": "python main.py"
