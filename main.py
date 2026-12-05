@@ -7,7 +7,6 @@ import asyncio
 load_dotenv()
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 
-# --- تحديد صلاحيات البوت (Intents) ---
 intents = discord.Intents.all()
 
 # --- إنشاء كائن البوت ---
