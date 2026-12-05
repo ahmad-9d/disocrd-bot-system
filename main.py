@@ -14,7 +14,6 @@ intents = discord.Intents.all()
 # --- إنشاء كائن البوت ---
 bot = commands.Bot(command_prefix="!", intents=intents, help_command=None)
 
-# --- حدث عند جاهزية البوت ---
 @bot.event
 async def on_ready():
     print(f'Logged in as {bot.user.name} ({bot.user.id})')
